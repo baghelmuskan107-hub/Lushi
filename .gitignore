@@ -1,0 +1,24 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+*.apk
+*.apk.idsig
+*.aab
+*.jks
+*.keystore
+*.idsig
+backups/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.log
+*_report.txt
+.idea/
+.DS_Store
+
+# Local backup files
+*.bak
+*.bak_*
+*~

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lushi</string>
+    <string name="accessibility_description">Lets Lushi scroll, tap items, go back, close apps and open recent apps when you ask by voice.</string>
+    <string name="notification_channel">Lushi listening</string>
+    <string name="notification_title">Lushi is listening</string>
+    <string name="notification_text">Tap to open Lushi</string>
+</resources>
